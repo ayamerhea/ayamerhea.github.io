@@ -413,3 +413,95 @@ button.card:hover .pill-arrow i,button.tile:hover .pill-arrow i{transform:transl
 
 /* футер: графит */
 .ftr{background:var(--ink)}
+
+/* ================= v3: смелая версия ================= */
+.hdr{background:var(--page);border-bottom:0}
+.hero{padding:56px 0 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-160px;top:-120px;width:720px;height:720px;border-radius:50%;background:var(--salad);opacity:.35;filter:blur(20px);pointer-events:none}
+.hero .wrap{position:relative}
+.hero__h{font-size:84px;line-height:.94;letter-spacing:-.045em}
+.hero__text .lead{font-size:20px}
+.hero__text{gap:48px}
+.hero__img{border-radius:40px;height:600px;flex:0 0 520px;position:relative}
+.hero__img::after{content:"Ответим за 2 часа";position:absolute;left:-40px;bottom:48px;background:var(--black);color:#fff;padding:18px 26px;border-radius:24px;font-family:var(--display);font-weight:600;font-size:20px;transform:rotate(-4deg);box-shadow:0 20px 40px rgba(35,41,31,.18)}
+.checks{padding:56px 0 0}
+.checks li{font-size:18px}
+
+/* бегущая строка */
+.ticker{background:var(--salad);color:var(--ink);overflow:hidden;white-space:nowrap;padding:22px 0;margin-top:24px;transform:rotate(-1.5deg);margin-left:-40px;margin-right:-40px}
+.ticker__track{display:inline-flex;gap:48px;animation:ticker 38s linear infinite;font-family:var(--display);font-weight:600;font-size:32px;letter-spacing:-.02em}
+.ticker__track span{display:inline-flex;align-items:center;gap:48px}
+.ticker__track span::after{content:"✱";font-size:22px;opacity:.7}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* крупные заголовки и подписи-пилюли */
+.h2{font-size:72px;letter-spacing:-.04em;line-height:.98}
+.eyebrow{display:inline-flex;align-items:center;min-height:34px;padding:0 16px;border-radius:var(--r-pill);background:var(--blue);color:var(--ink);font-size:14px;font-weight:600;letter-spacing:0;text-transform:none;margin-bottom:28px}
+.sec{padding:120px 0}
+.sec-head{margin-bottom:56px}
+.sec--grey{background:var(--grey)}
+
+/* карточки «Что вам нужно» — крупнее */
+.card--tint{padding:16px 16px 28px;border-radius:32px}
+.ph--card{height:280px;border-radius:24px}
+.card--tint .t24{font-size:32px;line-height:1.05;letter-spacing:-.02em}
+.card--tint>span:not(.tag):not(.pill-arrow){padding:0 12px}
+
+/* направления: тёмная секция */
+#directions{background:var(--black);color:#fff}
+#directions .eyebrow{background:var(--salad);color:var(--ink)}
+#directions .h2{color:#fff}
+#directions .muted{color:var(--salad)}
+#directions .tile{background:rgba(255,255,255,.08);color:#fff;min-height:300px;border-radius:32px}
+#directions .tile:hover{background:var(--salad);color:var(--ink)}
+#directions .tile .body{opacity:.75}
+#directions .tile .pill-arrow{border-color:rgba(255,255,255,.5);color:inherit}
+#directions .tile .pill-arrow i{background:var(--salad);color:var(--ink)}
+#directions .tile--ghost{background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+#directions .t20{font-size:28px;letter-spacing:-.02em}
+
+/* клиники и врачи */
+.ccard{border-radius:32px;background:#fff}
+.ccard .ph{height:260px;border-radius:24px}
+.ccard .t20m{font-size:24px;letter-spacing:-.02em}
+.doc{border-radius:32px;min-height:560px}
+.doc>.ph{border-radius:24px}
+.doc::after{border-radius:24px}
+
+/* как это работает */
+#how .card--tint{padding:28px;min-height:280px;border-radius:32px}
+#how .step__n{font-size:64px;font-family:var(--display);font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--black);opacity:1}
+#how .step__t{font-size:36px;letter-spacing:-.03em;margin-top:auto}
+
+/* почему с нами */
+#why .feat{padding-top:32px}
+#why .feat .t20{font-size:28px;letter-spacing:-.02em}
+#why .feat .feat__plus{font-size:56px}
+
+/* панель-призыв крупнее */
+.cta-panel{border-radius:48px}
+.cta-panel__main .h2{font-size:64px}
+
+/* форма */
+#lead .h2{font-size:88px}
+
+/* футер */
+.ftr{padding:96px 0}
+.ftr .logo{font-size:40px;letter-spacing:-.03em}
+
+@media (max-width:960px){
+  .hero__h{font-size:64px}
+  .hero__img{flex:auto;height:360px;border-radius:28px}
+  .hero__img::after{left:16px;bottom:24px}
+  .h2{font-size:48px}
+  .sec{padding:72px 0}
+  .ticker{margin-left:-20px;margin-right:-20px}
+  .ticker__track{font-size:24px}
+}
+@media (max-width:640px){
+  .hero__h{font-size:44px}
+  .h2{font-size:36px}
+  .cta-panel__main .h2{font-size:36px}
+  #lead .h2{font-size:44px}
+  .ph--card{height:220px}
+}
