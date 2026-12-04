@@ -21,7 +21,8 @@
     <div class="hero__in">
       <div class="hero__text">
         <div>
-          <h1 class="h1">Лечение в лучших клиниках Китая</h1>
+          <span class="tag tag--plain">Медтуризм · Китай</span>
+          <h1 class="h1 hero__h">Лечение в лучших клиниках <span class="muted">Китая</span></h1>
           <p class="lead">Подберём клинику, организуем поездку и будем рядом до возвращения домой.</p>
         </div>
         <div class="btns">
@@ -40,65 +41,84 @@
   </div>
 </section>
 
-<!-- Что вам нужно -->
+<!-- Что вам нужно: пастельные карточки с фото и тегом -->
 <section class="sec sec--grey seg">
   <div class="wrap">
     <p class="eyebrow">[ Запрос ]</p>
-    <h2 class="h2 sec-head">Что вам нужно?</h2>
+    <h2 class="h2 sec-head">Что вам <span class="muted">нужно?</span></h2>
     <div class="grid3">
-      <button type="button" class="card" data-dir="Стоматология / эстетика" data-note="Улучшить внешность">
+      <button type="button" class="card card--tint card--sand" data-dir="Стоматология / эстетика" data-note="Улучшить внешность">
+        <div class="ph ph--card">Фото<span class="tag">Эстетика</span></div>
         <span class="t24">Улучшить внешность</span><span class="body">Импланты, виниры, пластика</span>
-        <span class="more" data-i="upright">Подобрать врача</span>
+        <span class="pill-arrow">Подобрать врача <i>↗</i></span>
       </button>
-      <button type="button" class="card" data-dir="Чекап" data-note="Проверить здоровье">
-        <span class="t24">Проверить здоровье</span><span class="body">Чекап за один визит<br>или второе мнение</span>
-        <span class="more" data-i="upright">Выбрать чекап</span>
+      <button type="button" class="card card--tint card--blue" data-dir="Чекап" data-note="Проверить здоровье">
+        <div class="ph ph--card">Фото<span class="tag">Чекап</span></div>
+        <span class="t24">Проверить здоровье</span><span class="body">Чекап за один визит или второе мнение</span>
+        <span class="pill-arrow">Выбрать чекап <i>↗</i></span>
       </button>
-      <button type="button" class="card" data-dir="Лечение заболевания" data-note="Вылечить болезнь">
+      <button type="button" class="card card--tint card--salad" data-dir="Лечение заболевания" data-note="Вылечить болезнь">
+        <div class="ph ph--card">Фото<span class="tag">Лечение</span></div>
         <span class="t24">Вылечить болезнь</span><span class="body">Онкология, сердце, позвоночник и другое</span>
-        <span class="more" data-i="upright">Подобрать клинику</span>
+        <span class="pill-arrow">Подобрать клинику <i>↗</i></span>
       </button>
     </div>
     <div class="card urgent">
-      <div style="display:flex;flex-direction:column;gap:12px">
+      <div class="urgent__txt">
         <span class="t24">Срочный случай?</span><span class="body">Ответим за 2 часа</span>
       </div>
-      <button type="button" class="btn" style="min-width:203px" data-dir="Срочный случай" data-note="Срочный случай — ответим за 2 часа">Написать</button>
+      <button type="button" class="btn btn--arrow" data-dir="Срочный случай" data-note="Срочный случай — ответим за 2 часа">Написать</button>
     </div>
   </div>
 </section>
 
-<!-- Направления -->
+<!-- Направления: плитки с центрированным текстом -->
 <section class="sec" id="directions">
   <div class="wrap">
     <p class="eyebrow">[ Направления ]</p>
-    <h2 class="h2 sec-head">Направления</h2>
+    <h2 class="h2 sec-head">Направления <span class="muted">лечения</span></h2>
     <div class="grid4">
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Стоматология"><span class="t20">Стоматология</span><span class="body">Импланты, виниры, брекеты</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Пластическая хирургия"><span class="t20">Пластическая хирургия</span><span class="body">Нос, веки, контур лица и тела</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Косметология"><span class="t20">Косметология</span><span class="body">Инъекции, лазер, уход за кожей</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Онкология"><span class="t20">Онкология</span><span class="body">Иммунотерапия, протонная терапия</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Кардиология и нейрохирургия"><span class="t20">Кардиология и нейрохирургия</span><span class="body">Операция на сердце и мозге</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Чекап"><span class="t20">Чекапы</span><span class="body">МРТ, КТ, анализы за один визит</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <button type="button" class="card card--line" style="min-height:241px" data-dir="Ортопедия"><span class="t20">Ортопедия</span><span class="body">Суставы и позвоночник</span><span class="more" data-i="upright">Подобрать клинику</span></button>
-      <div class="card card--grey" style="min-height:241px">
-        <span class="t20">Другое</span><span class="body">Расскажите и мы подберем вам клинику</span>
-        <button type="button" class="btn btn--line btn--block" style="margin-top:auto" data-dir="Другое">Написать</button>
-      </div>
+      <button type="button" class="tile" data-dir="Стоматология"><span class="t20">Стоматология</span><span class="body">Импланты, виниры, брекеты</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile" data-dir="Пластическая хирургия"><span class="t20">Пластическая хирургия</span><span class="body">Нос, веки, контур лица и тела</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile" data-dir="Косметология"><span class="t20">Косметология</span><span class="body">Инъекции, лазер, уход за кожей</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile" data-dir="Онкология"><span class="t20">Онкология</span><span class="body">Иммунотерапия, протонная терапия</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile" data-dir="Кардиология и нейрохирургия"><span class="t20">Кардиология и нейрохирургия</span><span class="body">Операция на сердце и мозге</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile" data-dir="Чекап"><span class="t20">Чекапы</span><span class="body">МРТ, КТ, анализы за один визит</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile" data-dir="Ортопедия"><span class="t20">Ортопедия</span><span class="body">Суставы и позвоночник</span><span class="pill-arrow">Подобрать клинику <i>↗</i></span></button>
+      <button type="button" class="tile tile--ghost" data-dir="Другое"><span class="t20">Другое</span><span class="body">Расскажите, и мы подберём клинику</span><span class="pill-arrow">Написать <i>↗</i></span></button>
     </div>
   </div>
 </section>
 
-<!-- Фотополоса -->
+<!-- Панель-призыв: голубая подложка, наклонные карточки (как в блоке «Запишитесь на консультацию») -->
 <section class="band-wrap">
-  <div class="wrap"><div class="ph band">Фото · широкий кадр клиники</div></div>
+  <div class="wrap">
+    <div class="cta-panel">
+      <div class="cta-panel__card cta-panel__card--l">
+        <span class="avatar"></span>
+        <p>На консультации врач изучит ваш диагноз и подскажет, подходит ли лечение в Китае.</p>
+      </div>
+      <div class="cta-panel__main">
+        <h2 class="h2">Запишитесь на консультацию, чтобы понять, <span class="muted">подходит ли вам лечение</span></h2>
+        <p class="lead">Бесплатно. Ответим в течение дня.</p>
+        <div class="btns btns--center">
+          <a href="#lead" class="btn btn--arrow">Записаться</a>
+          <a href="#faq" class="btn btn--line">Задать вопрос</a>
+        </div>
+      </div>
+      <div class="cta-panel__card cta-panel__card--r">
+        <span class="avatar"></span>
+        <p>Переводчик с вами на каждом этапе: от первого вопроса врачу до выписки.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- Клиники -->
 <section class="sec sec--grey" id="clinics">
   <div class="wrap">
     <div class="sec-head sec-head--row">
-      <div><h2 class="h2">12 ведущих госбольниц</h2><p class="lead">Шанхай и Ханчжоу</p></div>
+      <div><p class="eyebrow">[ Клиники ]</p><h2 class="h2">12 ведущих <span class="muted">госбольниц</span></h2><p class="lead">Шанхай и Ханчжоу</p></div>
       <div class="tabs" role="tablist" aria-label="Город">
         <button type="button" class="tab" role="tab" aria-selected="true" data-city="all">Все</button>
         <button type="button" class="tab" role="tab" aria-selected="false" data-city="Шанхай">Шанхай</button>
@@ -109,11 +129,11 @@
   </div>
 </section>
 
-<!-- Ведущие врачи -->
-<section class="sec sec--grey sec--tight-top" id="doctors">
+<!-- Ведущие врачи: карточки с фото и стеклянной плашкой -->
+<section class="sec sec--tight-top" id="doctors">
   <div class="wrap">
-    <div class="sec-head sec-head--row" style="padding-top:80px">
-      <h2 class="h2">Ведущие врачи</h2>
+    <div class="sec-head sec-head--row">
+      <div><p class="eyebrow">[ Врачи ]</p><h2 class="h2">Ведущие <span class="muted">врачи</span></h2></div>
       <div class="arrows">
         <button type="button" class="round" data-i="left" data-slider="doc-slider" data-step="-1" aria-label="Назад"></button>
         <button type="button" class="round" data-i="right" data-slider="doc-slider" data-step="1" aria-label="Вперёд"></button>
@@ -124,17 +144,17 @@
 </section>
 
 <!-- Как это работает -->
-<section class="sec" id="how">
+<section class="sec sec--grey" id="how">
   <div class="wrap">
     <p class="eyebrow">[ Процесс ]</p>
-    <h2 class="h2 sec-head">Как это работает</h2>
+    <h2 class="h2 sec-head">Как это <span class="muted">работает</span></h2>
     <ol class="grid3">
-      <li class="card card--line step"><span class="step__n">01</span><span class="t24 step__t">Заявка</span><span class="body">Бесплатно, ответим за день</span></li>
-      <li class="card card--line step"><span class="step__n">02</span><span class="t24 step__t">Подбор клиник</span><span class="body">Переведём документы, получим ответ врачей</span></li>
-      <li class="card card--line step"><span class="step__n">03</span><span class="t24 step__t">Поездка</span><span class="body">Визы, билеты, жильё, трансфер</span></li>
-      <li class="card card--line step"><span class="step__n">04</span><span class="t24 step__t">Лечение</span><span class="body">Переводчик и менеджер рядом</span></li>
-      <li class="card card--line step"><span class="step__n">05</span><span class="t24 step__t">Дома</span><span class="body">Выписка на русском, остаёмся на связи</span></li>
-      <li class="card card--grey step step--cta">
+      <li class="card card--tint card--sand step"><span class="step__n">01</span><span class="t24 step__t">Заявка</span><span class="body">Бесплатно, ответим за день</span></li>
+      <li class="card card--tint card--blue step"><span class="step__n">02</span><span class="t24 step__t">Подбор клиник</span><span class="body">Переведём документы, получим ответ врачей</span></li>
+      <li class="card card--tint card--salad step"><span class="step__n">03</span><span class="t24 step__t">Поездка</span><span class="body">Визы, билеты, жильё, трансфер</span></li>
+      <li class="card card--tint card--sand step"><span class="step__n">04</span><span class="t24 step__t">Лечение</span><span class="body">Переводчик и менеджер рядом</span></li>
+      <li class="card card--tint card--blue step"><span class="step__n">05</span><span class="t24 step__t">Дома</span><span class="body">Выписка на русском, остаёмся на связи</span></li>
+      <li class="card card--line step step--cta">
         <span class="t24">Два договора</span><span class="body">Один нам за сервис по смете, второй напрямую с клиникой за лечение</span>
         <button type="button" class="btn btn--line btn--block" data-note="Вопрос про договоры и оплату">Написать</button>
       </li>
@@ -142,35 +162,36 @@
   </div>
 </section>
 
-<!-- Партнёры -->
-<section class="sec sec--grey" id="partners">
+<!-- Почему с нами спокойно: четыре колонки с плюсами -->
+<section class="sec" id="why">
   <div class="wrap">
-    <div class="sec-head"><h2 class="h2">Партнёры</h2><p class="lead">Помогают сделать поездку спокойной</p></div>
-    <div class="grid4">
-      <div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div>
-      <div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div>
+    <p class="eyebrow">[ Почему мы ]</p>
+    <h2 class="h2 sec-head">Почему с нами <span class="muted">спокойно</span></h2>
+    <div class="grid4 feats">
+      <div class="feat"><span class="feat__plus" aria-hidden="true">+</span><span class="t20">Без наценок</span><span class="body">Лечение оплачиваете клинике</span></div>
+      <div class="feat"><span class="feat__plus" aria-hidden="true">+</span><span class="t20">Один менеджер</span><span class="body">От заявки до возвращения</span></div>
+      <div class="feat"><span class="feat__plus" aria-hidden="true">+</span><span class="t20">Без языка</span><span class="body">Переводчик на каждом приёме</span></div>
+      <div class="feat"><span class="feat__plus" aria-hidden="true">+</span><span class="t20">Только топ-клиники</span><span class="body">Университетские госбольницы</span></div>
     </div>
   </div>
 </section>
 
-<!-- Почему с нами спокойно -->
-<section class="sec" id="why">
+<!-- Партнёры -->
+<section class="sec sec--grey" id="partners">
   <div class="wrap">
-    <h2 class="h2 sec-head">Почему с нами спокойно</h2>
+    <div class="sec-head"><p class="eyebrow">[ Партнёры ]</p><h2 class="h2">Партнёры</h2><p class="lead">Помогают сделать поездку спокойной</p></div>
     <div class="grid4">
-      <div class="card card--line" style="min-height:143px"><span class="t20">Без наценок</span><span class="body">Лечение оплачиваете клинике</span></div>
-      <div class="card card--line" style="min-height:143px"><span class="t20">Один менеджер</span><span class="body">От заявки до возвращения</span></div>
-      <div class="card card--line" style="min-height:143px"><span class="t20">Без языка</span><span class="body">Переводчик на каждом приёме</span></div>
-      <div class="card card--line" style="min-height:143px"><span class="t20">Только топ-клиники</span><span class="body">Университетские госбольницы</span></div>
+      <div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div>
+      <div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div><div class="plogo"><span>логотип</span></div>
     </div>
   </div>
 </section>
 
 <!-- Истории клиентов -->
-<section class="sec sec--grey" id="stories">
+<section class="sec" id="stories">
   <div class="wrap">
     <div class="sec-head sec-head--row">
-      <h2 class="h2">Истории клиентов</h2>
+      <div><p class="eyebrow">[ Отзывы ]</p><h2 class="h2">Истории <span class="muted">клиентов</span></h2></div>
       <div class="arrows">
         <button type="button" class="round" data-i="left" data-slider="story-slider" data-step="-1" aria-label="Назад"></button>
         <button type="button" class="round" data-i="right" data-slider="story-slider" data-step="1" aria-label="Вперёд"></button>
@@ -188,36 +209,36 @@
 </section>
 
 <!-- Новости -->
-<section class="sec" id="news">
+<section class="sec sec--grey" id="news">
   <div class="wrap">
     <div class="sec-head sec-head--row" style="align-items:center">
-      <h2 class="h2">Новости</h2>
-      <a href="news.html" class="btn" style="min-width:203px">Все новости</a>
+      <div><p class="eyebrow">[ Медиа ]</p><h2 class="h2">Новости</h2></div>
+      <a href="news.html" class="link-plus">Все новости</a>
     </div>
     <div class="grid3" id="news-grid"></div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section class="sec sec--grey" id="faq">
+<section class="sec" id="faq">
   <div class="wrap">
     <p class="eyebrow">[ FAQ ]</p>
-    <h2 class="h2 sec-head">Ответы на частые вопросы</h2>
+    <h2 class="h2 sec-head">Ответы на частые <span class="muted">вопросы</span></h2>
     <div class="faq">
-      <details open><summary>Вы клиника?<span data-i="plus"></span></summary><p class="meta" style="opacity:.8">Нет, мы организуем поездку. Лечит клиника по договору с вами.</p></details>
-      <details><summary>Сколько стоит лечение?<span data-i="plus"></span></summary><p class="meta" style="opacity:.8">Цену называет клиника после изучения документов. Точная — после осмотра на месте.</p></details>
-      <details><summary>Как платить?<span data-i="plus"></span></summary><p class="meta" style="opacity:.8">Нам — за сервис по смете. Клинике — за лечение, напрямую.</p></details>
-      <details><summary>Нужен английский или китайский?<span data-i="plus"></span></summary><p class="meta" style="opacity:.8">Нет, переводчик с вами на всех этапах.</p></details>
-      <details><summary>Как отправить документы?<span data-i="plus"></span></summary><p class="meta" style="opacity:.8">После заявки пришлём защищённую ссылку.</p></details>
+      <details open><summary>Вы клиника?<span data-i="plus"></span></summary><p class="meta">Нет, мы организуем поездку. Лечит клиника по договору с вами.</p></details>
+      <details><summary>Сколько стоит лечение?<span data-i="plus"></span></summary><p class="meta">Цену называет клиника после изучения документов. Точная — после осмотра на месте.</p></details>
+      <details><summary>Как платить?<span data-i="plus"></span></summary><p class="meta">Нам — за сервис по смете. Клинике — за лечение, напрямую.</p></details>
+      <details><summary>Нужен английский или китайский?<span data-i="plus"></span></summary><p class="meta">Нет, переводчик с вами на всех этапах.</p></details>
+      <details><summary>Как отправить документы?<span data-i="plus"></span></summary><p class="meta">После заявки пришлём защищённую ссылку.</p></details>
     </div>
   </div>
 </section>
 
-<!-- Форма -->
-<section class="sec" id="lead">
+<!-- Форма: тёмная секция как у блока «Получите консультацию специалиста» -->
+<section class="sec sec--dark" id="lead">
   <div class="wrap lead-in">
     <div class="lead-in__text">
-      <div><h2 class="h2">Оставьте заявку</h2><p class="lead">Консультация бесплатная. Ответим в течение дня.</p></div>
+      <div><p class="eyebrow eyebrow--light">[ Заявка ]</p><h2 class="h2">Оставьте заявку</h2><p class="lead">Консультация бесплатная. Ответим в течение дня.</p></div>
       <a href="tel:+79039999134" class="lead-in__phone">+7 903 999-91-34</a>
     </div>
     <form class="form" id="lead-form" novalidate>
@@ -238,7 +259,7 @@
         <label class="agree"><input type="checkbox" required> <span>Согласен с <a href="doc.html?d=policy">обработкой данных</a> и <a href="doc.html?d=offer">офертой</a></span></label>
       </div>
       <p class="ferr" role="alert">Заполните имя, контакт и отметьте согласие</p>
-      <button type="submit" class="btn btn--block">Отправить заявку</button>
+      <button type="submit" class="btn btn--arrow btn--block">Отправить заявку</button>
       <div class="thanks" role="status">
         <span class="t24">Спасибо, заявка отправлена</span>
         <span class="body">Менеджер свяжется с вами в течение рабочего дня.</span>

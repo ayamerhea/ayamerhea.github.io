@@ -312,4 +312,104 @@ a.chip:hover{background:var(--black);color:var(--white)}
   .ftr__contacts{align-items:flex-start}
   .ftr__links{gap:20px}
   .proto{display:none}
+  .cta-panel{padding:48px 24px}
+  .cta-panel__card{position:static;transform:none;width:auto;margin:0 0 16px}
+  .tile{min-height:200px}
 }
+
+/* ================= v2: главная по референсам ================= */
+.muted{color:var(--sand-dark)}
+.tag{display:inline-flex;align-items:center;min-height:32px;padding:0 16px;border-radius:var(--r-pill);background:#fff;font-size:14px;line-height:1}
+.tag--plain{background:var(--grey);margin-bottom:24px}
+.hero__h{font-size:64px}
+.hero__text .lead{max-width:460px}
+.btns--center{justify-content:center}
+.link-plus{font-size:16px;opacity:.75}
+.link-plus::before{content:"+ "}
+
+/* кнопка-пилюля со стрелкой (как «Записаться» / «подробнее ↗») */
+.pill-arrow{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 6px 0 20px;border:1px solid var(--black);border-radius:var(--r-pill);font-size:16px;align-self:flex-start;margin-top:auto;transition:background .2s,color .2s}
+.pill-arrow i{width:36px;height:36px;border-radius:50%;background:var(--black);color:#fff;font-style:normal;display:inline-flex;align-items:center;justify-content:center;font-size:16px;transition:transform .2s}
+button.card:hover .pill-arrow i,button.tile:hover .pill-arrow i{transform:translate(2px,-2px)}
+
+/* пастельные карточки */
+.card--tint{padding:12px 12px 24px;gap:12px}
+.card--tint>span:not(.tag):not(.pill-arrow){padding:0 12px}
+.card--tint .pill-arrow{margin-left:12px;margin-top:12px}
+.card--sand{background:var(--grey)}
+.card--blue{background:var(--blue)}
+.card--salad{background:#E2EFCD}
+.ph--card{position:relative;height:200px;border-radius:16px;margin:0 0 12px}
+.ph--card .tag{position:absolute;top:16px;left:16px}
+.card.urgent{border-radius:var(--r-card)}
+.urgent__txt{display:flex;flex-direction:column;gap:12px}
+
+/* направления: плитки */
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:32px 24px 24px;min-height:240px;border-radius:var(--r-card);background:var(--grey);border:0;text-align:left;cursor:pointer;font:inherit;color:inherit;transition:background .2s,transform .2s}
+.tile:hover{background:#E2EFCD;transform:translateY(-3px)}
+.tile--ghost{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
+.tile--ghost:hover{background:var(--grey)}
+
+/* панель-призыв */
+.cta-panel{position:relative;background:var(--blue);border-radius:32px;padding:120px 40px;overflow:hidden}
+.cta-panel__main{max-width:600px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.cta-panel__main .h2{font-size:48px}
+.cta-panel__main .lead{opacity:.8}
+.cta-panel__card{position:absolute;width:230px;background:var(--page);border-radius:var(--r-card);padding:48px 24px 24px;box-shadow:0 10px 30px rgba(35,41,31,.06)}
+.cta-panel__card--l{left:24px;top:48px;transform:rotate(-4deg)}
+.cta-panel__card--r{right:24px;bottom:48px;transform:rotate(3deg)}
+.cta-panel__card p{font-size:16px;line-height:1.35}
+.avatar{position:absolute;top:16px;left:16px;width:40px;height:40px;border-radius:50%;background:var(--ph)}
+.band-wrap{padding:0 0 80px}
+
+/* клиники */
+.ccard{padding:12px;overflow:hidden;gap:0;min-height:0}
+.ccard .ph{height:220px;border-radius:16px;margin:0}
+.ccard__body{padding:16px 12px 12px}
+.ccard .row-meta{color:var(--sand-dark);opacity:1}
+
+/* врачи: фото во всю карточку + стеклянная плашка */
+.doc{position:relative;padding:16px;min-height:520px;justify-content:flex-end;overflow:hidden;background:var(--grey)}
+.doc>.ph{position:absolute;inset:16px;height:auto;margin:0;border-radius:20px}
+.doc>*:not(.ph){position:relative;z-index:1}
+.doc::after{content:"";position:absolute;left:16px;right:16px;bottom:16px;height:44%;background:rgba(255,255,255,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:20px;z-index:0}
+.doc .t20m,.doc .meta,.doc .more{padding-left:12px;padding-right:12px}
+.doc .row-meta{margin-top:4px}
+.doc .more{padding-top:12px;padding-bottom:12px}
+
+/* как это работает: пастель */
+.step{min-height:240px;padding:24px 24px 28px}
+.step--cta{padding:32px 24px 24px}
+
+/* почему: колонки с плюсом */
+.feat{display:flex;flex-direction:column;gap:12px;padding-top:24px;border-top:1px solid var(--line)}
+.feat__plus{font-size:32px;line-height:1;font-weight:300;color:var(--black)}
+
+/* тёмная (оливовая) форма */
+.sec--dark{background:var(--black);color:#fff}
+.sec--dark .lead{opacity:.8}
+.sec--dark .eyebrow{color:var(--salad)}
+.sec--dark .h2{color:#fff}
+#lead .lead-in__phone{color:#fff}
+#lead .form{background:transparent;padding:0}
+#lead .inp{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.4);border-radius:0;color:#fff;padding:16px 0}
+#lead .inp::placeholder{color:rgba(255,255,255,.6)}
+#lead .inp option{color:var(--ink)}
+#lead .inp:focus{border-color:var(--salad)}
+#lead .sel svg{color:#fff}
+#lead .agree{color:#fff}
+#lead .agree input{border-color:#fff;background:transparent}
+#lead .agree input:checked{background:var(--salad);border-color:var(--salad)}
+#lead .agree input:checked::after{border-color:var(--ink)}
+#lead .chosen{background:rgba(255,255,255,.12);color:#fff}
+#lead .chosen button{color:#fff}
+#lead .ferr{color:#ffd0c4}
+#lead .thanks .t24{color:#fff}
+#lead .btn{background:var(--salad);color:var(--ink);border-color:var(--salad)}
+#lead .btn:hover{background:#fff;border-color:#fff}
+#lead .btn--line{background:transparent;color:#fff;border-color:#fff}
+#lead .btn--line:hover{background:#fff;color:var(--ink)}
+#lead .form .btn--block{margin-top:32px}
+
+/* футер: графит */
+.ftr{background:var(--ink)}
