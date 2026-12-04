@@ -505,3 +505,8 @@ button.card:hover .pill-arrow i,button.tile:hover .pill-arrow i{transform:transl
   #lead .h2{font-size:44px}
   .ph--card{height:220px}
 }
+
+/* v4: заглушки фото выглядят как оформленные плашки, а не серые коробки; метка прототипа скрыта */
+.ph{background:radial-gradient(120% 90% at 20% 10%,rgba(255,255,255,.55),transparent 60%),linear-gradient(135deg,#E9DFCB 0%,#D6E9F2 55%,#E2EFCD 100%);color:transparent;position:relative;overflow:hidden}
+.ph::after{content:"";position:absolute;width:55%;aspect-ratio:1;left:22%;top:22%;border-radius:50%;background:rgba(255,255,255,.35);filter:blur(2px)}
+.proto{display:none}
